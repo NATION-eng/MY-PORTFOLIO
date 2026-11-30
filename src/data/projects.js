@@ -32,7 +32,7 @@ export const projects = [
     description:
       "City-wide mega musical and gospel evangelism experience portal by Jerusalem Choir and Adventist Possibility Ministries, featuring live stream coordination, schedule matrix, and donation workflows.",
     image1: "/Images/connectedinpraise_real.png",
-    url: "https://connectedinpraise.vercel.app/",
+    url: "https://www.connectedinpraise.com/",
     tags: ["React", "Tailwind CSS", "Event Platform", "Framer Motion", "Vite"],
   },
   {
@@ -97,7 +97,7 @@ export const projects = [
     description:
       "A modern business website for a grooming brand, designed to showcase services and give visitors a clean, confident first impression.",
     image1: "/Images/cad_cutz_real.png",
-    url: "https://cad-cutz-ice.vercel.app/",
+    url: "https://www.cadcutz.com/",
     tags: ["JavaScript", "CSS", "Lifestyle"],
   },
 ];

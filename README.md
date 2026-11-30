@@ -33,7 +33,7 @@
 | :--- | :--- | :--- | :--- |
 | **ASF RSU 45th Jubilee** | Alumni & Jubilee Event Platform | [asfrsualumni.org](https://www.asfrsualumni.org/) | React, TypeScript, Tailwind CSS, Vite |
 | **Masterview Consults** | Engineering & Heavy Haulage Logistics | [masterviewcel.vercel.app](https://masterviewcel.vercel.app/) | Next.js, React, TypeScript, Tailwind CSS |
-| **Connected in Praise** | Mega Praise Concert & Evangelism | [connectedinpraise.vercel.app](https://connectedinpraise.vercel.app/) | React, Tailwind CSS, Event Platform, Vite |
+| **Connected in Praise** | Mega Praise Concert & Evangelism | [connectedinpraise.com](https://www.connectedinpraise.com/) | React, Tailwind CSS, Event Platform, Vite |
 | **M-CEL TECH** | Enterprise IT & Cloud Platform | [mceltech.com](https://mceltech.com/) | Next.js, React, TypeScript, Tailwind CSS |
 | **M-CEL Tech Academy** | EdTech & Talent Certification (PWA) | [m-cel-tech-academy.vercel.app](https://m-cel-tech-academy.vercel.app/) | React, PWA, Tailwind CSS, Vite |
 | **VOLT Energy** | High-Octane Product Landing Experience | [voltenergy-nine.vercel.app](https://voltenergy-nine.vercel.app/) | React, Framer Motion, Tailwind CSS |
