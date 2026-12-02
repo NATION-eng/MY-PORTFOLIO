@@ -371,7 +371,7 @@ const ResumeModal = ({ isOpen, onClose }) => {
                   <div className="resume-project-card">
                     <div className="resume-project-card__top">
                       <h4 className="resume-project-card__name">Masterview Consults</h4>
-                      <a href="https://masterviewcel.vercel.app/" target="_blank" rel="noreferrer" className="resume-project-card__link">
+                      <a href="https://www.masterviewcel.com/" target="_blank" rel="noreferrer" className="resume-project-card__link">
                         Live Site <FiExternalLink />
                       </a>
                     </div>

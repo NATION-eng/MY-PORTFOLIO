@@ -24,7 +24,7 @@ export const projects = [
     description:
       "High-scale corporate engineering and technical logistics platform for certified multidisciplinary construction, electrical/mechanical installations, steel fabrication, and nationwide heavy haulage.",
     image1: "/Images/masterviewcel_real.png",
-    url: "https://masterviewcel.vercel.app/",
+    url: "https://www.masterviewcel.com/",
     tags: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Industrial Eng"],
   },
   {
@@ -34,6 +34,14 @@ export const projects = [
     image1: "/Images/connectedinpraise_real.png",
     url: "https://www.connectedinpraise.com/",
     tags: ["React", "Tailwind CSS", "Event Platform", "Framer Motion", "Vite"],
+  },
+  {
+    title: "Neatify Solutions",
+    description:
+      "Premium residential, commercial, and Airbnb/cottage turnover cleaning service platform for Kawartha Lakes, Ontario, featuring tailored service booking, quote request workflows, and live client reviews.",
+    image1: "/Images/neatifysolutions_real.png",
+    url: "https://www.neatifysolutions.ca/",
+    tags: ["React", "Tailwind CSS", "Vite", "Booking Platform", "Local SEO"],
   },
   {
     title: "M-CEL TECH",
